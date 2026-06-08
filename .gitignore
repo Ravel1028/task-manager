@@ -1,0 +1,8 @@
+f-end/node_modules
+b-end/node_modules
+
+f-end/dist
+b-end/dist
+
+f-end/.env
+b-end/.env
