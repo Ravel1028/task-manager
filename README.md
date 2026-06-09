@@ -61,23 +61,23 @@ Taski is a full-stack MERN (MongoDB, Express.js, React.js, Node.js) application 
 
 ### Login Page
 
-![Login Page](screenshots/login.png)
+![Login Page](f-end/screenshots/login.png)
 
 ### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](f-end/screenshots/dashboard.png)
 
 ### Add Task
 
-![Add Task](screenshots/add-task.png)
+![Add Task](f-end/screenshots/add-task.png)
 
 ### Task Details
 
-![Task Details](screenshots/task-details.png)
+![Task Details](f-end/screenshots/task-details.png)
 
 ### Edit Task
 
-![Edit Task](screenshots/edit-task.png)
+![Edit Task](f-end/screenshots/edit-task.png)
 
 ## ⚙️ Installation
 
